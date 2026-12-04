@@ -1,0 +1,6 @@
+{
+  "TITLE": "POS Security",
+  "DESCRIPTION": "İşletme yetkilerini ve eşzamanlı iade sınırlarını test edin.",
+  "INPUT_HELP": "sale_cents ve refunds_cents alanları tam sayı kuruş değerleri alır.",
+  "LIMIT": "Tam kullanıcı oturumu ve satış/iade arayüzü için python3 app.py komutunu çalıştırın."
+}
